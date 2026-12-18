@@ -1,0 +1,17 @@
+{
+ "legi": "12345678",
+ "reserve_A": null,
+ "reserve_W": null,
+ "mean_S_A": null,
+ "mean_S_W": null,
+ "mean_S_AW": null,
+ "sd_S_AW_exact": null,
+ "sd_S_AW_naive": null,
+ "sd_S_AW_poisson": null,
+ "mean_S_AW_poisson": null,
+ "stoploss_AW_exact": {"0.0": null, "0.05": null, "0.1": null},
+ "stoploss_AW_naive": {"0.0": null, "0.05": null, "0.1": null},
+ "stoploss_AW_poisson": {"0.0": null, "0.05": null, "0.1": null},
+ "reserve_with_additional_2pct": null,
+ "sd_AW_with_additional_2pct": null
+}
